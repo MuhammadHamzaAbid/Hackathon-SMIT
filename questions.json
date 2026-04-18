@@ -1,0 +1,302 @@
+[
+    {
+        "q": "Which keyword defines a function in Python?",
+        "opts": {
+            "A": "func",
+            "B": "define",
+            "C": "def",
+            "D": "function"
+        },
+        "ans": "C",
+        "cat": "Python Basics",
+        "diff": 1
+    },
+    {
+        "q": "Output of print(type(10))?",
+        "opts": {
+            "A": "<class 'float'>",
+            "B": "<class 'int'>",
+            "C": "<class 'str'>",
+            "D": "<class 'num'>"
+        },
+        "ans": "B",
+        "cat": "Python Basics",
+        "diff": 1
+    },
+    {
+        "q": "Which is a mutable data type?",
+        "opts": {
+            "A": "tuple",
+            "B": "str",
+            "C": "list",
+            "D": "int"
+        },
+        "ans": "C",
+        "cat": "Python Basics",
+        "diff": 1
+    },
+    {
+        "q": "What does len() return?",
+        "opts": {
+            "A": "Data type",
+            "B": "Memory size",
+            "C": "Number of elements",
+            "D": "Last index"
+        },
+        "ans": "C",
+        "cat": "Python Basics",
+        "diff": 1
+    },
+    {
+        "q": "Floor division operator?",
+        "opts": {
+            "A": "/",
+            "B": "//",
+            "C": "%",
+            "D": "**"
+        },
+        "ans": "B",
+        "cat": "Python Basics",
+        "diff": 1
+    },
+    {
+        "q": "Key-value pair data structure?",
+        "opts": {
+            "A": "List",
+            "B": "Tuple",
+            "C": "Set",
+            "D": "Dictionary"
+        },
+        "ans": "D",
+        "cat": "Data Structures",
+        "diff": 1
+    },
+    {
+        "q": "List index access time complexity?",
+        "opts": {
+            "A": "O(n)",
+            "B": "O(1)",
+            "C": "O(log n)",
+            "D": "O(n\u00b2)"
+        },
+        "ans": "B",
+        "cat": "Data Structures",
+        "diff": 2
+    },
+    {
+        "q": "Method to add element at list end?",
+        "opts": {
+            "A": "add()",
+            "B": "insert()",
+            "C": "append()",
+            "D": "extend()"
+        },
+        "ans": "C",
+        "cat": "Data Structures",
+        "diff": 1
+    },
+    {
+        "q": "What does a set NOT allow?",
+        "opts": {
+            "A": "Integers",
+            "B": "Strings",
+            "C": "Duplicates",
+            "D": "Booleans"
+        },
+        "ans": "C",
+        "cat": "Data Structures",
+        "diff": 2
+    },
+    {
+        "q": "Dict O(1) average operation?",
+        "opts": {
+            "A": "Sort",
+            "B": "Lookup by key",
+            "C": "Find max",
+            "D": "Iterate all"
+        },
+        "ans": "B",
+        "cat": "Data Structures",
+        "diff": 2
+    },
+    {
+        "q": "Best loop for known iterations?",
+        "opts": {
+            "A": "while",
+            "B": "do-while",
+            "C": "for",
+            "D": "repeat"
+        },
+        "ans": "C",
+        "cat": "Control Flow",
+        "diff": 1
+    },
+    {
+        "q": "What does 'break' do in a loop?",
+        "opts": {
+            "A": "Skip iteration",
+            "B": "Exit loop",
+            "C": "Restart",
+            "D": "Pause"
+        },
+        "ans": "B",
+        "cat": "Control Flow",
+        "diff": 1
+    },
+    {
+        "q": "Output: for i in range(3): print(i)?",
+        "opts": {
+            "A": "1 2 3",
+            "B": "0 1 2",
+            "C": "0 1 2 3",
+            "D": "1 2"
+        },
+        "ans": "B",
+        "cat": "Control Flow",
+        "diff": 2
+    },
+    {
+        "q": "Keyword to skip current iteration?",
+        "opts": {
+            "A": "pass",
+            "B": "skip",
+            "C": "continue",
+            "D": "next"
+        },
+        "ans": "C",
+        "cat": "Control Flow",
+        "diff": 2
+    },
+    {
+        "q": "x after: x=0; while x<5: x+=1?",
+        "opts": {
+            "A": "3",
+            "B": "4",
+            "C": "5",
+            "D": "6"
+        },
+        "ans": "C",
+        "cat": "Control Flow",
+        "diff": 3
+    },
+    {
+        "q": "Function calling itself is?",
+        "opts": {
+            "A": "Nested",
+            "B": "Lambda",
+            "C": "Recursive",
+            "D": "Generator"
+        },
+        "ans": "C",
+        "cat": "Functions",
+        "diff": 2
+    },
+    {
+        "q": "Return value without return stmt?",
+        "opts": {
+            "A": "0",
+            "B": "False",
+            "C": "None",
+            "D": "empty str"
+        },
+        "ans": "C",
+        "cat": "Functions",
+        "diff": 2
+    },
+    {
+        "q": "Valid lambda expression?",
+        "opts": {
+            "A": "lambda: x+y",
+            "B": "lambda x,y: x+y",
+            "C": "def lambda(x)",
+            "D": "lambda(x)=x"
+        },
+        "ans": "B",
+        "cat": "Functions",
+        "diff": 3
+    },
+    {
+        "q": "Variable scope inside function?",
+        "opts": {
+            "A": "Global",
+            "B": "Local",
+            "C": "Universal",
+            "D": "Module"
+        },
+        "ans": "B",
+        "cat": "Functions",
+        "diff": 2
+    },
+    {
+        "q": "What does *args allow?",
+        "opts": {
+            "A": "Keyword args",
+            "B": "Default args",
+            "C": "Variable positional",
+            "D": "No args"
+        },
+        "ans": "C",
+        "cat": "Functions",
+        "diff": 3
+    },
+    {
+        "q": "OOP principle for inheritance?",
+        "opts": {
+            "A": "Encapsulation",
+            "B": "Polymorphism",
+            "C": "Inheritance",
+            "D": "Abstraction"
+        },
+        "ans": "C",
+        "cat": "OOP",
+        "diff": 2
+    },
+    {
+        "q": "First param of class method?",
+        "opts": {
+            "A": "this",
+            "B": "cls",
+            "C": "self",
+            "D": "me"
+        },
+        "ans": "C",
+        "cat": "OOP",
+        "diff": 1
+    },
+    {
+        "q": "Method called on object creation?",
+        "opts": {
+            "A": "__start__",
+            "B": "__init__",
+            "C": "__new__",
+            "D": "__create__"
+        },
+        "ans": "B",
+        "cat": "OOP",
+        "diff": 2
+    },
+    {
+        "q": "Method overriding means?",
+        "opts": {
+            "A": "Same name in one class",
+            "B": "Redefine parent in child",
+            "C": "Call many times",
+            "D": "Hide method"
+        },
+        "ans": "B",
+        "cat": "OOP",
+        "diff": 3
+    },
+    {
+        "q": "Static method decorator?",
+        "opts": {
+            "A": "@classmethod",
+            "B": "@staticmethod",
+            "C": "@property",
+            "D": "@static"
+        },
+        "ans": "B",
+        "cat": "OOP",
+        "diff": 3
+    }
+]
